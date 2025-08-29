@@ -25,7 +25,7 @@ O objetivo é criar uma aplicação funcional para **gerenciar tarefas** de form
 
 ## Interface
 <p align="center">
-   <img src="./img/lista_de_tarefas.png" alt="lista" width="400">
+   <img src="lista-tarefas/img/lista_de_tarefas.png" alt="lista" width="400">
 </p>
 
 
@@ -39,6 +39,9 @@ O objetivo é criar uma aplicação funcional para **gerenciar tarefas** de form
    cd lista_tarefas
    ```
 3. Execute o arquivo index.html
+4. Adicione algumas tarefas
+5. Saia do browser
+6. Retorne ao browser e veja que a lista não foi removida devido ao LocalStorage contido no browser.
 
 ## Licença
 Projeto para fins educativos.
